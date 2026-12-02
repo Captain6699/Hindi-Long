@@ -1,0 +1,1932 @@
+{
+ "fps": 30,
+ "totalFrames": 21458,
+ "durationSec": 714.26,
+ "cues": [
+  {
+   "i": 1,
+   "startFrame": 2,
+   "endFrame": 90,
+   "text": "एक नीला स्कूटर, जिसका बायाँ शीशा ग़ायब है।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 2,
+   "startFrame": 112,
+   "endFrame": 154,
+   "text": "हैंडल पर स्टील का टिफ़िन लटका है।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 3,
+   "startFrame": 170,
+   "endFrame": 204,
+   "text": "तीन किक में स्टार्ट होता है।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 4,
+   "startFrame": 218,
+   "endFrame": 308,
+   "text": "उसी स्कूटर ने एक रात मुझे ज़मीन पर बैठा दिया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 5,
+   "startFrame": 331,
+   "endFrame": 339,
+   "text": "सुनिए…",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 6,
+   "startFrame": 353,
+   "endFrame": 395,
+   "text": "आप ज़रा मेरे साथ चलिए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 7,
+   "startFrame": 405,
+   "endFrame": 465,
+   "text": "अहमदाबाद, मणिनगर की एक तंग गली में।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 8,
+   "startFrame": 483,
+   "endFrame": 523,
+   "text": "रात के बारह बजने वाले थे।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 9,
+   "startFrame": 537,
+   "endFrame": 747,
+   "text": "सुबह सात बजे तक मुझे चार लाख बीस हज़ार रुपये चाहिए थे, और मेरी जेब में थे सिर्फ़ तीन हज़ार।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 10,
+   "startFrame": 777,
+   "endFrame": 824,
+   "text": "आप होते तो किसके दरवाज़े पर जाते?",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 11,
+   "startFrame": 851,
+   "endFrame": 871,
+   "text": "मैं गया था।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 12,
+   "startFrame": 881,
+   "endFrame": 1000,
+   "text": "और जो जवाब मिला, उसे सुनकर मैंने अपने ही काका को कंजूस कह दिया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 13,
+   "startFrame": 1025,
+   "endFrame": 1048,
+   "text": "सात साल हो गए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 14,
+   "startFrame": 1066,
+   "endFrame": 1124,
+   "text": "वो एक लफ़्ज़ आज भी मेरे गले में अटका है।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 15,
+   "startFrame": 1144,
+   "endFrame": 1171,
+   "text": "पहले काका से मिलवा दूँ।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 16,
+   "startFrame": 1189,
+   "endFrame": 1209,
+   "text": "मनसुख काका।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 17,
+   "startFrame": 1227,
+   "endFrame": 1250,
+   "text": "पापा के छोटे भाई।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 18,
+   "startFrame": 1264,
+   "endFrame": 1312,
+   "text": "उस वक़्त सड़सठ साल के थे।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 19,
+   "startFrame": 1331,
+   "endFrame": 1487,
+   "text": "मणिनगर की पुरानी सोसायटी में दो कमरों का घर, जिसका छत का पंखा चलता कम है और आवाज़ ज़्यादा करता है।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 20,
+   "startFrame": 1516,
+   "endFrame": 1573,
+   "text": "काका की कलाई पर एक एचएमटी की घड़ी थी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 21,
+   "startFrame": 1589,
+   "endFrame": 1602,
+   "text": "बंद।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 22,
+   "startFrame": 1618,
+   "endFrame": 1672,
+   "text": "सात बजकर बीस मिनट पर रुकी हुई, बरसों से।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 23,
+   "startFrame": 1691,
+   "endFrame": 1796,
+   "text": "मैंने एक बार कहा, काका, ठीक करवा लीजिए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 24,
+   "startFrame": 1811,
+   "endFrame": 1827,
+   "text": "वो हँसे।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 25,
+   "startFrame": 1836,
+   "endFrame": 1901,
+   "text": "घड़ी बंद है, बेटा। मैं लेट नहीं होता।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 26,
+   "startFrame": 1913,
+   "endFrame": 1955,
+   "text": "और स्कूटर का बायाँ शीशा?",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 27,
+   "startFrame": 1969,
+   "endFrame": 2074,
+   "text": "वो उन्होंने उन्नीस सौ निन्यानवे में टूटने दिया, फिर लगवाया ही नहीं।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 28,
+   "startFrame": 2093,
+   "endFrame": 2102,
+   "text": "बोले,",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 29,
+   "startFrame": 2102,
+   "endFrame": 2143,
+   "text": "जो पीछे से आना है, आ जाएगा।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 30,
+   "startFrame": 2168,
+   "endFrame": 2201,
+   "text": "एक बात बीच में कह दूँ।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 31,
+   "startFrame": 2212,
+   "endFrame": 2322,
+   "text": "आप इस चैनल पर पहली बार आए हैं, तो नीचे के लाल बटन से थोड़ा जुड़ जाइए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 32,
+   "startFrame": 2330,
+   "endFrame": 2465,
+   "text": "यहाँ मैं ऐसे ही घर-आँगन के क़िस्से सुनाता हूँ, और अगला क़िस्सा भी किसी की चौखट से ही उठेगा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 33,
+   "startFrame": 2507,
+   "endFrame": 2563,
+   "text": "आप कभी अहमदाबाद के किसी सिग्नल पर रुके हैं?",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 34,
+   "startFrame": 2573,
+   "endFrame": 2656,
+   "text": "वो वाला, जिसमें एक सौ बीस सेकंड की बत्ती होती है।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 35,
+   "startFrame": 2670,
+   "endFrame": 2796,
+   "text": "अगर रुके हैं, तो हो सकता है आपके बगल में एक बुज़ुर्ग स्कूटर बंद करके खाखरा खा रहे हों।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 36,
+   "startFrame": 2804,
+   "endFrame": 2858,
+   "text": "चार खाखरे, एक सिग्नल।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 37,
+   "startFrame": 2864,
+   "endFrame": 2888,
+   "text": "वो काका थे।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 38,
+   "startFrame": 2896,
+   "endFrame": 3003,
+   "text": "हैंडल के टिफ़िन में खाखरे, पीछे फ़्लास्क में घर की चाय।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 39,
+   "startFrame": 3016,
+   "endFrame": 3149,
+   "text": "और जब भी घर में कोई उदास बैठा होता, काका चुपचाप स्टील का गिलास उसकी तरफ़ बढ़ा देते।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 40,
+   "startFrame": 3167,
+   "endFrame": 3179,
+   "text": "चाय पी ले।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 41,
+   "startFrame": 3196,
+   "endFrame": 3204,
+   "text": "बस।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 42,
+   "startFrame": 3220,
+   "endFrame": 3259,
+   "text": "इतनी ही उनकी तसल्ली थी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 43,
+   "startFrame": 3274,
+   "endFrame": 3315,
+   "text": "मैं अंदर ही अंदर हँसता था।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 44,
+   "startFrame": 3332,
+   "endFrame": 3343,
+   "text": "और मैं?",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 45,
+   "startFrame": 3355,
+   "endFrame": 3398,
+   "text": "चौबीस साल का चिराग।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 46,
+   "startFrame": 3411,
+   "endFrame": 3470,
+   "text": "हाथ में किस्तों पर लिया आईफ़ोन, ईएमआई छब्बीस महीने बाक़ी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 47,
+   "startFrame": 3484,
+   "endFrame": 3539,
+   "text": "पैरों में ग्यारह हज़ार के स्नीकर्स।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 48,
+   "startFrame": 3553,
+   "endFrame": 3607,
+   "text": "हर इतवार नया कैफ़े, नई रील।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 49,
+   "startFrame": 3618,
+   "endFrame": 3793,
+   "text": "तनख़्वाह बत्तीस हज़ार, और बचत का नाम सुनकर मुझे हँसी आती थी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 50,
+   "startFrame": 3804,
+   "endFrame": 3895,
+   "text": "मेरा मानना था, दुनिया वही मानती है जो दिखता है।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 51,
+   "startFrame": 3908,
+   "endFrame": 3924,
+   "text": "और काका?",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 52,
+   "startFrame": 3937,
+   "endFrame": 4009,
+   "text": "काका मेरे लिए चलता-फिरता पुराना सामान थे।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 53,
+   "startFrame": 4025,
+   "endFrame": 4039,
+   "text": "एक बात और।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 54,
+   "startFrame": 4057,
+   "endFrame": 4164,
+   "text": "हर इतवार सुबह काका फाफड़ा-जलेबी लेकर आते, पूरे घर के लिए, और ख़ुद कभी दो जलेबी से ज़्यादा नहीं खाते।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 55,
+   "startFrame": 4176,
+   "endFrame": 4252,
+   "text": "मेरे लिए अलग दोना, क्योंकि मैं सबसे ज़्यादा खाता था।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 56,
+   "startFrame": 4263,
+   "endFrame": 4356,
+   "text": "ये बात मुझे उस दिन याद नहीं थी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 57,
+   "startFrame": 4372,
+   "endFrame": 4426,
+   "text": "मेहुल भाई की शादी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 58,
+   "startFrame": 4442,
+   "endFrame": 4474,
+   "text": "बोपल का पार्टी प्लॉट।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 59,
+   "startFrame": 4487,
+   "endFrame": 4646,
+   "text": "मैं सात हज़ार की किराये की शेरवानी में दोस्तों के साथ पार्किंग में सेल्फ़ी ले रहा था।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 60,
+   "startFrame": 4658,
+   "endFrame": 4700,
+   "text": "तभी काका का स्कूटर आकर रुका।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 61,
+   "startFrame": 4713,
+   "endFrame": 4773,
+   "text": "तीन किक की आवाज़ पूरे प्लॉट में गूँजी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 62,
+   "startFrame": 4786,
+   "endFrame": 4806,
+   "text": "दोस्त हँस पड़े।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 63,
+   "startFrame": 4822,
+   "endFrame": 4833,
+   "text": "और मैं…",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 64,
+   "startFrame": 4846,
+   "endFrame": 4859,
+   "text": "मैंने कहा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 65,
+   "startFrame": 4874,
+   "endFrame": 4893,
+   "text": "ज़ोर से कहा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 66,
+   "startFrame": 4908,
+   "endFrame": 4965,
+   "text": "काका, अब इसे म्यूज़ियम में दे दो। लोग हमारे परिवार के बारे में क्या सोचेंगे?",
+   "speaker": "beta"
+  },
+  {
+   "i": 67,
+   "startFrame": 4973,
+   "endFrame": 5027,
+   "text": "दोस्तों ने ठहाका मारा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 68,
+   "startFrame": 5046,
+   "endFrame": 5080,
+   "text": "काका भी हँसे।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 69,
+   "startFrame": 5090,
+   "endFrame": 5159,
+   "text": "आस्तीन से सीट की धूल पोंछते हुए बोले,",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 70,
+   "startFrame": 5159,
+   "endFrame": 5264,
+   "text": "दे दूँगा, चिरागिया। पहले तू बता, कौन-सा म्यूज़ियम?",
+   "speaker": "tauji"
+  },
+  {
+   "i": 71,
+   "startFrame": 5280,
+   "endFrame": 5306,
+   "text": "पीछे काकी खड़ी थीं।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 72,
+   "startFrame": 5316,
+   "endFrame": 5345,
+   "text": "मैंने उनकी तरफ़ देखा नहीं।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 73,
+   "startFrame": 5354,
+   "endFrame": 5405,
+   "text": "मुझे आज भी याद है कि मैंने नहीं देखा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 74,
+   "startFrame": 5419,
+   "endFrame": 5528,
+   "text": "उस रात मैंने स्कूटर की तस्वीर डाली, नीचे लिखा, विंटेज वाइब्स।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 75,
+   "startFrame": 5535,
+   "endFrame": 5557,
+   "text": "तीन सौ लाइक आए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 76,
+   "startFrame": 5574,
+   "endFrame": 5632,
+   "text": "उसी शादी में मेहुल भाई ने मेरे कान में कहा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 77,
+   "startFrame": 5647,
+   "endFrame": 5805,
+   "text": "पता है, काका के अहमदाबाद में तीन फ़्लैट हैं? एक नारणपुरा, एक सैटेलाइट, एक बोपल।",
+   "speaker": "techie"
+  },
+  {
+   "i": 78,
+   "startFrame": 5821,
+   "endFrame": 5832,
+   "text": "मैं हँसा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 79,
+   "startFrame": 5845,
+   "endFrame": 5882,
+   "text": "तीन? और ये स्कूटर?",
+   "speaker": "beta"
+  },
+  {
+   "i": 80,
+   "startFrame": 5896,
+   "endFrame": 5978,
+   "text": "कंजूस हैं। किसी को एक पैसा नहीं देंगे। देखना।",
+   "speaker": "techie"
+  },
+  {
+   "i": 81,
+   "startFrame": 5994,
+   "endFrame": 6011,
+   "text": "मैंने देखा नहीं।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 82,
+   "startFrame": 6025,
+   "endFrame": 6044,
+   "text": "मैंने मान लिया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 83,
+   "startFrame": 6052,
+   "endFrame": 6118,
+   "text": "सुनी हुई बात को मैंने देखी हुई बात बना लिया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 84,
+   "startFrame": 6134,
+   "endFrame": 6165,
+   "text": "आप भी कभी ऐसा करते हैं ना?",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 85,
+   "startFrame": 6175,
+   "endFrame": 6309,
+   "text": "किसी की चप्पल देखकर तय कर लेते हैं कि उसके पास क्या होगा, क्या नहीं।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 86,
+   "startFrame": 6320,
+   "endFrame": 6366,
+   "text": "उस रात घर में पापा की पसंद की खिचड़ी बनी थी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 87,
+   "startFrame": 6391,
+   "endFrame": 6431,
+   "text": "पापा ने दूसरी बार माँगी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 88,
+   "startFrame": 6456,
+   "endFrame": 6481,
+   "text": "और उसके बाद…",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 89,
+   "startFrame": 6506,
+   "endFrame": 6543,
+   "text": "उनके सीने में दर्द उठा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 90,
+   "startFrame": 6566,
+   "endFrame": 6612,
+   "text": "बैठे-बैठे पसीने में नहा गए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 91,
+   "startFrame": 6641,
+   "endFrame": 6755,
+   "text": "मम्मी की चीख़ मुझे आज भी रसोई की दीवार से टकराती सुनाई देती है।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 92,
+   "startFrame": 6775,
+   "endFrame": 6830,
+   "text": "हम सैटेलाइट रोड वाले अस्पताल पहुँचे।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 93,
+   "startFrame": 6853,
+   "endFrame": 6913,
+   "text": "डॉक्टर ने रिपोर्ट देखी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 94,
+   "startFrame": 6937,
+   "endFrame": 6945,
+   "text": "बोले,",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 95,
+   "startFrame": 6945,
+   "endFrame": 7093,
+   "text": "एंजियोप्लास्टी सुबह आठ बजे है। सात बजे तक चार लाख बीस हज़ार जमा करवाइए। देर हुई तो स्लॉट निकल जाएगा।",
+   "speaker": "doctor"
+  },
+  {
+   "i": 96,
+   "startFrame": 7113,
+   "endFrame": 7164,
+   "text": "चार लाख बीस हज़ार।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 97,
+   "startFrame": 7185,
+   "endFrame": 7236,
+   "text": "मेरे खाते में तीन हज़ार एक सौ।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 98,
+   "startFrame": 7260,
+   "endFrame": 7304,
+   "text": "फ़ोन खोला तो किस्त का मैसेज चमक रहा था।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 99,
+   "startFrame": 7328,
+   "endFrame": 7391,
+   "text": "मुझे पता है आप क्या सोच रहे हैं।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 100,
+   "startFrame": 7415,
+   "endFrame": 7454,
+   "text": "कि मैं सीधा काका के पास गया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 101,
+   "startFrame": 7471,
+   "endFrame": 7511,
+   "text": "हाँ, गया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 102,
+   "startFrame": 7535,
+   "endFrame": 7650,
+   "text": "मेहुल भाई की बात कान में बज रही थी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 103,
+   "startFrame": 7671,
+   "endFrame": 7690,
+   "text": "तीन फ़्लैट।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 104,
+   "startFrame": 7706,
+   "endFrame": 7714,
+   "text": "तीन।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 105,
+   "startFrame": 7740,
+   "endFrame": 7792,
+   "text": "रात के ग्यारह बजकर पैंतालीस मिनट।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 106,
+   "startFrame": 7815,
+   "endFrame": 7835,
+   "text": "काका की गली।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 107,
+   "startFrame": 7856,
+   "endFrame": 7952,
+   "text": "और गली के कोने में वही नीला स्कूटर, सोया हुआ।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 108,
+   "startFrame": 7972,
+   "endFrame": 8014,
+   "text": "आपके मन में अभी कोई चेहरा आया?",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 109,
+   "startFrame": 8038,
+   "endFrame": 8101,
+   "text": "जिसे आपने उसके पुराने जूतों से तौल दिया था?",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 110,
+   "startFrame": 8115,
+   "endFrame": 8161,
+   "text": "उसे आज रात एक फ़ोन कर दीजिए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 111,
+   "startFrame": 8177,
+   "endFrame": 8276,
+   "text": "और ये क़िस्सा उसे सुनाने का मन करे, तो भेज दीजिए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 112,
+   "startFrame": 8335,
+   "endFrame": 8368,
+   "text": "काकी ने दरवाज़ा खोला।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 113,
+   "startFrame": 8404,
+   "endFrame": 8443,
+   "text": "इतनी रात, चिराग?",
+   "speaker": "dadi"
+  },
+  {
+   "i": 114,
+   "startFrame": 8483,
+   "endFrame": 8639,
+   "text": "अंदर पीली बत्ती में काका खाट पर बैठे थे, नाक पर चश्मा, हाथ में वही फ़्लास्क।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 115,
+   "startFrame": 8665,
+   "endFrame": 8722,
+   "text": "मुझे देखते ही उन्होंने गिलास में चाय डाली।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 116,
+   "startFrame": 8751,
+   "endFrame": 8784,
+   "text": "आ, चाय पी ले।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 117,
+   "startFrame": 8821,
+   "endFrame": 8856,
+   "text": "मैंने गिलास पीछे सरका दिया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 118,
+   "startFrame": 8885,
+   "endFrame": 9062,
+   "text": "काका, चाय नहीं। पैसे चाहिए। चार लाख बीस हज़ार। सुबह सात बजे तक। पापा…",
+   "speaker": "beta"
+  },
+  {
+   "i": 119,
+   "startFrame": 9088,
+   "endFrame": 9148,
+   "text": "मेरी आवाज़ बैठ गई।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 120,
+   "startFrame": 9183,
+   "endFrame": 9208,
+   "text": "काका ने पूछा,",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 121,
+   "startFrame": 9208,
+   "endFrame": 9281,
+   "text": "भाई साहब कैसे हैं? डॉक्टर ने क्या कहा?",
+   "speaker": "tauji"
+  },
+  {
+   "i": 122,
+   "startFrame": 9310,
+   "endFrame": 9332,
+   "text": "मैंने सब बता दिया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 123,
+   "startFrame": 9355,
+   "endFrame": 9369,
+   "text": "वो चुप रहे।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 124,
+   "startFrame": 9396,
+   "endFrame": 9417,
+   "text": "बहुत देर।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 125,
+   "startFrame": 9445,
+   "endFrame": 9514,
+   "text": "पंखा चलता रहा, आवाज़ करता रहा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 126,
+   "startFrame": 9542,
+   "endFrame": 9604,
+   "text": "फिर उन्होंने सिर्फ़ इतना कहा,",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 127,
+   "startFrame": 9604,
+   "endFrame": 9705,
+   "text": "तू अस्पताल लौट जा। पापा के पास रह। मैं देखता हूँ।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 128,
+   "startFrame": 9744,
+   "endFrame": 9762,
+   "text": "देखता हूँ।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 129,
+   "startFrame": 9791,
+   "endFrame": 9833,
+   "text": "हमारे घरों में इसका मतलब क्या होता है, आप जानते हैं ना?",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 130,
+   "startFrame": 9856,
+   "endFrame": 9875,
+   "text": "देखता हूँ…",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 131,
+   "startFrame": 9897,
+   "endFrame": 9942,
+   "text": "यानी नहीं।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 132,
+   "startFrame": 9963,
+   "endFrame": 10003,
+   "text": "नरम तरीक़े से, नहीं।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 133,
+   "startFrame": 10041,
+   "endFrame": 10060,
+   "text": "मैं उठ खड़ा हुआ।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 134,
+   "startFrame": 10081,
+   "endFrame": 10172,
+   "text": "चाय का गिलास मेज़ पर वैसा ही पड़ा रहा, भाप उठती हुई।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 135,
+   "startFrame": 10187,
+   "endFrame": 10229,
+   "text": "दरवाज़े पर पहुँचकर मैं मुड़ा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 136,
+   "startFrame": 10249,
+   "endFrame": 10310,
+   "text": "बहुत धीमे बोला, पर इतना कि काकी भी सुन लें।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 137,
+   "startFrame": 10343,
+   "endFrame": 10469,
+   "text": "तीन-तीन फ़्लैट। और आप… कंजूस ही निकले, काका।",
+   "speaker": "beta"
+  },
+  {
+   "i": 138,
+   "startFrame": 10500,
+   "endFrame": 10524,
+   "text": "काका ने कुछ नहीं कहा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 139,
+   "startFrame": 10545,
+   "endFrame": 10590,
+   "text": "बस गिलास उठाकर वापस रख दिया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 140,
+   "startFrame": 10614,
+   "endFrame": 10646,
+   "text": "बारह बजकर दस मिनट।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 141,
+   "startFrame": 10671,
+   "endFrame": 10698,
+   "text": "मैं गली में अकेला था।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 142,
+   "startFrame": 10720,
+   "endFrame": 10820,
+   "text": "और उस वक़्त मेरे पास इकलौता रास्ता था, जो मुझे सबसे आसान लगा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 143,
+   "startFrame": 10844,
+   "endFrame": 10931,
+   "text": "जो-जो मैंने दिखाने के लिए ख़रीदा था, वो सब बेच देना।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 144,
+   "startFrame": 10958,
+   "endFrame": 11006,
+   "text": "कुनाल पुराने फ़ोन ख़रीदता-बेचता था।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 145,
+   "startFrame": 11022,
+   "endFrame": 11070,
+   "text": "आईफ़ोन इक्कीस हज़ार में गया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 146,
+   "startFrame": 11093,
+   "endFrame": 11148,
+   "text": "उसी फ़ोन में डेढ़ साल की रीलें थीं।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 147,
+   "startFrame": 11158,
+   "endFrame": 11203,
+   "text": "विंटेज वाइब्स वाली तस्वीर भी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 148,
+   "startFrame": 11224,
+   "endFrame": 11263,
+   "text": "स्नीकर्स चार हज़ार।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 149,
+   "startFrame": 11275,
+   "endFrame": 11315,
+   "text": "घड़ी और चेन छब्बीस हज़ार।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 150,
+   "startFrame": 11338,
+   "endFrame": 11384,
+   "text": "कुनाल ने अपनी जेब से पाँच दिए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 151,
+   "startFrame": 11393,
+   "endFrame": 11409,
+   "text": "ध्रुव ने दो।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 152,
+   "startFrame": 11438,
+   "endFrame": 11520,
+   "text": "रात के साढ़े तीन बजे मेरे हाथ में एक प्लास्टिक की थैली थी, और थैली में अट्ठावन हज़ार रुपये।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 153,
+   "startFrame": 11540,
+   "endFrame": 11604,
+   "text": "चार लाख बीस हज़ार में से अट्ठावन हज़ार।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 154,
+   "startFrame": 11630,
+   "endFrame": 11696,
+   "text": "आप ख़ुद गिन लीजिए, कितना कम पड़ रहा है।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 155,
+   "startFrame": 11717,
+   "endFrame": 11759,
+   "text": "मैंने चौदह बार गिना था।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 156,
+   "startFrame": 11783,
+   "endFrame": 11821,
+   "text": "सुबह छह बजे मैं अस्पताल लौटा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 157,
+   "startFrame": 11828,
+   "endFrame": 11937,
+   "text": "पापा स्ट्रेचर पर थे, ऑपरेशन थिएटर के दरवाज़े के बाहर।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 158,
+   "startFrame": 11948,
+   "endFrame": 12001,
+   "text": "मम्मी दीवार से टिककर बैठी थीं, हाथ में माला।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 159,
+   "startFrame": 12025,
+   "endFrame": 12102,
+   "text": "मैंने थैली दिखाकर सिर हिला दिया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 160,
+   "startFrame": 12121,
+   "endFrame": 12185,
+   "text": "उनकी उँगली माला के एक ही मनके पर अटकी रह गई।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 161,
+   "startFrame": 12204,
+   "endFrame": 12225,
+   "text": "छह बजकर चालीस मिनट।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 162,
+   "startFrame": 12233,
+   "endFrame": 12285,
+   "text": "मैं काउंटर की तरफ़ चल पड़ा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 163,
+   "startFrame": 12301,
+   "endFrame": 12349,
+   "text": "मैं तय कर चुका था।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 164,
+   "startFrame": 12365,
+   "endFrame": 12401,
+   "text": "पैर पकड़ लूँगा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 165,
+   "startFrame": 12420,
+   "endFrame": 12448,
+   "text": "हाथ जोड़ लूँगा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 166,
+   "startFrame": 12464,
+   "endFrame": 12523,
+   "text": "जो कहना पड़े, कहूँगा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 167,
+   "startFrame": 12537,
+   "endFrame": 12582,
+   "text": "एक बार आप भी मेरे साथ चलिए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 168,
+   "startFrame": 12613,
+   "endFrame": 12665,
+   "text": "एक-एक क़दम गिनिए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 169,
+   "startFrame": 12678,
+   "endFrame": 12887,
+   "text": "मेरे हाथ में अट्ठावन हज़ार, और सामने तीन लाख बासठ हज़ार की खाई।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 170,
+   "startFrame": 12918,
+   "endFrame": 12984,
+   "text": "काउंटर पर पहुँचकर मैंने थैली आगे रख दी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 171,
+   "startFrame": 13001,
+   "endFrame": 13136,
+   "text": "मैडम, इतना ही हो पाया। बाक़ी… बाक़ी मैं आज ही… मैं कुछ भी…",
+   "speaker": "beta"
+  },
+  {
+   "i": 172,
+   "startFrame": 13166,
+   "endFrame": 13194,
+   "text": "लड़की ने स्क्रीन देखी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 173,
+   "startFrame": 13208,
+   "endFrame": 13220,
+   "text": "फिर मुझे।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 174,
+   "startFrame": 13242,
+   "endFrame": 13268,
+   "text": "किस मरीज़ के लिए, सर?",
+   "speaker": "bahu"
+  },
+  {
+   "i": 175,
+   "startFrame": 13296,
+   "endFrame": 13311,
+   "text": "हसमुख शाह।",
+   "speaker": "beta"
+  },
+  {
+   "i": 176,
+   "startFrame": 13336,
+   "endFrame": 13424,
+   "text": "उनका तो पूरा जमा हो चुका है। रात एक बजकर दस मिनट पर।",
+   "speaker": "bahu"
+  },
+  {
+   "i": 177,
+   "startFrame": 13454,
+   "endFrame": 13487,
+   "text": "मुझे लगा मैंने ग़लत सुना।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 178,
+   "startFrame": 13508,
+   "endFrame": 13517,
+   "text": "किसने?",
+   "speaker": "beta"
+  },
+  {
+   "i": 179,
+   "startFrame": 13532,
+   "endFrame": 13617,
+   "text": "एक बुज़ुर्ग थे। नक़द लाए थे। सात लाख। बोले, आगे की दवाइयाँ भी इसी में से काट लेना। रसीद पर नाम है, मनसुख शाह।",
+   "speaker": "bahu"
+  },
+  {
+   "i": 180,
+   "startFrame": 13633,
+   "endFrame": 13652,
+   "text": "मैं पूरी बात सुन नहीं पाया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 181,
+   "startFrame": 13674,
+   "endFrame": 13751,
+   "text": "थैली काउंटर पर ही छोड़कर भागा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 182,
+   "startFrame": 13771,
+   "endFrame": 13795,
+   "text": "सीढ़ियाँ।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 183,
+   "startFrame": 13810,
+   "endFrame": 13831,
+   "text": "गलियारा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 184,
+   "startFrame": 13864,
+   "endFrame": 13908,
+   "text": "पार्किंग।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 185,
+   "startFrame": 13923,
+   "endFrame": 13979,
+   "text": "एक सेकंड रुकिए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 186,
+   "startFrame": 13987,
+   "endFrame": 14029,
+   "text": "मैं भी रुका हूँ।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 187,
+   "startFrame": 14039,
+   "endFrame": 14051,
+   "text": "…",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 188,
+   "startFrame": 14073,
+   "endFrame": 14120,
+   "text": "सोचिए, आप मेरी जगह हैं।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 189,
+   "startFrame": 14158,
+   "endFrame": 14218,
+   "text": "रात की अपनी आवाज़ आपके कानों में बज रही है।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 190,
+   "startFrame": 14241,
+   "endFrame": 14312,
+   "text": "‘कंजूस ही निकले।’ और आपको बस एक मोड़ मुड़ना है।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 191,
+   "startFrame": 14330,
+   "endFrame": 14355,
+   "text": "मेरे साथ मुड़िए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 192,
+   "startFrame": 14382,
+   "endFrame": 14439,
+   "text": "पार्किंग के कोने में नीला स्कूटर।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 193,
+   "startFrame": 14471,
+   "endFrame": 14489,
+   "text": "बायाँ शीशा ग़ायब।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 194,
+   "startFrame": 14521,
+   "endFrame": 14567,
+   "text": "और बगल की सीढ़ी पर…",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 195,
+   "startFrame": 14588,
+   "endFrame": 14624,
+   "text": "काका।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 196,
+   "startFrame": 14646,
+   "endFrame": 14676,
+   "text": "वही कमीज़।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 197,
+   "startFrame": 14705,
+   "endFrame": 14762,
+   "text": "गोद में खाखरे का डिब्बा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 198,
+   "startFrame": 14778,
+   "endFrame": 14823,
+   "text": "बग़ल में खुला फ़्लास्क।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 199,
+   "startFrame": 14842,
+   "endFrame": 14978,
+   "text": "पैर में चप्पल, जिसका पट्टा गाँठ मारकर जोड़ा गया था।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 200,
+   "startFrame": 15000,
+   "endFrame": 15025,
+   "text": "उन्होंने मुझे देखा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 201,
+   "startFrame": 15050,
+   "endFrame": 15065,
+   "text": "मुस्कुराए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 202,
+   "startFrame": 15088,
+   "endFrame": 15144,
+   "text": "और स्टील का गिलास मेरी तरफ़ बढ़ा दिया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 203,
+   "startFrame": 15173,
+   "endFrame": 15194,
+   "text": "चाय पी ले, बेटा।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 204,
+   "startFrame": 15221,
+   "endFrame": 15230,
+   "text": "मैं…",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 205,
+   "startFrame": 15256,
+   "endFrame": 15284,
+   "text": "मैं वहीं बैठ गया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 206,
+   "startFrame": 15303,
+   "endFrame": 15352,
+   "text": "उसी ठंडी, गंदी सीढ़ी पर।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 207,
+   "startFrame": 15372,
+   "endFrame": 15403,
+   "text": "फिर बैठा भी नहीं गया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 208,
+   "startFrame": 15422,
+   "endFrame": 15454,
+   "text": "माथा उनके पैरों पर।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 209,
+   "startFrame": 15476,
+   "endFrame": 15538,
+   "text": "उसी चप्पल पर, जिसकी गाँठ…",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 210,
+   "startFrame": 15547,
+   "endFrame": 15555,
+   "text": "काका…",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 211,
+   "startFrame": 15582,
+   "endFrame": 15608,
+   "text": "काका…",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 212,
+   "startFrame": 15620,
+   "endFrame": 15669,
+   "text": "मुँह से बस यही निकल रहा था।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 213,
+   "startFrame": 15682,
+   "endFrame": 15714,
+   "text": "मैं उठ नहीं पाया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 214,
+   "startFrame": 15735,
+   "endFrame": 15764,
+   "text": "पूरे दस मिनट।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 215,
+   "startFrame": 15778,
+   "endFrame": 15850,
+   "text": "नर्सें गुज़रती रहीं, वार्ड-बॉय गुज़रते रहे।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 216,
+   "startFrame": 15860,
+   "endFrame": 15888,
+   "text": "किसी ने कुछ नहीं कहा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 217,
+   "startFrame": 15909,
+   "endFrame": 15950,
+   "text": "मेरी पीठ पर एक हाथ था।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 218,
+   "startFrame": 15967,
+   "endFrame": 15985,
+   "text": "काँपता हुआ।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 219,
+   "startFrame": 16004,
+   "endFrame": 16052,
+   "text": "धीरे-धीरे थपकता हुआ।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 220,
+   "startFrame": 16077,
+   "endFrame": 16230,
+   "text": "अरे उठ। उठ ना। सीढ़ी गंदी है, तेरी इतनी महँगी पैंट ख़राब हो जाएगी।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 221,
+   "startFrame": 16250,
+   "endFrame": 16363,
+   "text": "मैं हँसा या रोया, मुझे आज तक नहीं पता।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 222,
+   "startFrame": 16387,
+   "endFrame": 16417,
+   "text": "मैंने उनकी कलाई देखी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 223,
+   "startFrame": 16433,
+   "endFrame": 16476,
+   "text": "सात बजकर बीस मिनट।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 224,
+   "startFrame": 16495,
+   "endFrame": 16554,
+   "text": "मैंने रुँधे गले से पूछा,",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 225,
+   "startFrame": 16554,
+   "endFrame": 16633,
+   "text": "काका… आप रात एक बजे से यहीं हैं?",
+   "speaker": "beta"
+  },
+  {
+   "i": 226,
+   "startFrame": 16660,
+   "endFrame": 16709,
+   "text": "घड़ी बंद है, बेटा,",
+   "speaker": "tauji"
+  },
+  {
+   "i": 227,
+   "startFrame": 16730,
+   "endFrame": 16755,
+   "text": "वो बोले।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 228,
+   "startFrame": 16776,
+   "endFrame": 16814,
+   "text": "मैं लेट नहीं होता।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 229,
+   "startFrame": 16835,
+   "endFrame": 16925,
+   "text": "आपने बताया क्यों नहीं? कह देते कि हाँ…",
+   "speaker": "beta"
+  },
+  {
+   "i": 230,
+   "startFrame": 16942,
+   "endFrame": 17180,
+   "text": "रात को हाँ बोल देता? वादा करने वाला आदमी रात भर सोता है, चिराग। जिसे करना होता है, वो बोलता कम है।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 231,
+   "startFrame": 17200,
+   "endFrame": 17273,
+   "text": "फिर वो खाखरे का डिब्बा बंद करते हुए बोले,",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 232,
+   "startFrame": 17273,
+   "endFrame": 17650,
+   "text": "जिस साल मिल पर ताला लगा, मैं तैंतीस का था। जानता है, पहली नीलामी किसकी हुई? मैनेजर साहब की गाड़ी की। सूट, घड़ी, गाड़ी। सब सबसे पहले बिका। जो दिखता है ना, चिराग, वो सबसे पहले बिकता है। जो नहीं दिखता, वही काम आता है।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 233,
+   "startFrame": 17672,
+   "endFrame": 17893,
+   "text": "पहला फ़्लैट मैंने उन्नीस सौ अट्ठानवे में लिया। ग्यारह साल खाखरे खाकर। दूसरा दो हज़ार आठ में।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 234,
+   "startFrame": 17911,
+   "endFrame": 17949,
+   "text": "वो रुके।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 235,
+   "startFrame": 17967,
+   "endFrame": 18081,
+   "text": "तीसरा तेरे नाम है। चाबी मेरे पास है।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 236,
+   "startFrame": 18098,
+   "endFrame": 18157,
+   "text": "मेरे नाम? काका, आपने कभी…",
+   "speaker": "beta"
+  },
+  {
+   "i": 237,
+   "startFrame": 18171,
+   "endFrame": 18428,
+   "text": "बताता, तो तू भरोसे बैठ जाता। जिसे पता हो कि गद्दी मिलेगी, वो कमाना छोड़ देता है। मुझे तुझे कमाना सिखाना था, पाना नहीं।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 238,
+   "startFrame": 18450,
+   "endFrame": 18477,
+   "text": "मैंने कहा,",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 239,
+   "startFrame": 18477,
+   "endFrame": 18615,
+   "text": "मैंने आपको कंजूस कहा था, काका। रात को। आपके दरवाज़े पर।",
+   "speaker": "beta"
+  },
+  {
+   "i": 240,
+   "startFrame": 18632,
+   "endFrame": 18659,
+   "text": "उन्होंने कंधे उचकाए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 241,
+   "startFrame": 18677,
+   "endFrame": 18899,
+   "text": "सब कहते हैं। कहने दे। मुझे बुरा तब लगता, जब कोई ज़रूरत पर मेरे दरवाज़े आए और मैं ख़ाली हाथ निकलूँ।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 242,
+   "startFrame": 18916,
+   "endFrame": 18985,
+   "text": "मैंने अपनी ग़लती बता दी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 243,
+   "startFrame": 19003,
+   "endFrame": 19025,
+   "text": "आपकी वाली…",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 244,
+   "startFrame": 19042,
+   "endFrame": 19061,
+   "text": "मन में रखिए, कहिए मत।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 245,
+   "startFrame": 19081,
+   "endFrame": 19169,
+   "text": "ऑपरेशन थिएटर से पापा के बाहर आने से पहले मम्मी आ गई थीं।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 246,
+   "startFrame": 19187,
+   "endFrame": 19292,
+   "text": "वो काका के पैरों की तरफ़ झुकीं, और काका दो क़दम पीछे हट गए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 247,
+   "startFrame": 19308,
+   "endFrame": 19364,
+   "text": "भाभी, बड़ी हो आप। ऐसे नहीं।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 248,
+   "startFrame": 19381,
+   "endFrame": 19429,
+   "text": "मम्मी ने उनके दोनों हाथ पकड़ लिए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 249,
+   "startFrame": 19446,
+   "endFrame": 19463,
+   "text": "कुछ कहा नहीं।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 250,
+   "startFrame": 19486,
+   "endFrame": 19505,
+   "text": "कह भी नहीं पाईं।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 251,
+   "startFrame": 19525,
+   "endFrame": 19574,
+   "text": "मैं काउंटर से अपनी थैली उठा लाया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 252,
+   "startFrame": 19595,
+   "endFrame": 19658,
+   "text": "काका, ये अट्ठावन हज़ार… आप रख लीजिए।",
+   "speaker": "beta"
+  },
+  {
+   "i": 253,
+   "startFrame": 19674,
+   "endFrame": 19851,
+   "text": "ये तेरे हैं। तेरे फ़ोन की क़ीमत। फ़ोन वापस मत ख़रीद। इसे बैंक में डाल दे। पहली बार।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 254,
+   "startFrame": 19869,
+   "endFrame": 19906,
+   "text": "उन्होंने मेरी हथेली बंद कर दी।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 255,
+   "startFrame": 19920,
+   "endFrame": 20003,
+   "text": "ये तेरी पहली बचत है। हाथ मत लगाना।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 256,
+   "startFrame": 20021,
+   "endFrame": 20158,
+   "text": "आज रात जब आप तकिये पर सिर रखेंगे, तो वो स्टील का गिलास शायद आपके सामने भी आएगा।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 257,
+   "startFrame": 20177,
+   "endFrame": 20188,
+   "text": "लीजिए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 258,
+   "startFrame": 20204,
+   "endFrame": 20240,
+   "text": "इस बार आप थाम लीजिए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 259,
+   "startFrame": 20263,
+   "endFrame": 20298,
+   "text": "आठ बजे पापा अंदर गए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 260,
+   "startFrame": 20312,
+   "endFrame": 20368,
+   "text": "दस बजे डॉक्टर बाहर आए और मुस्कुराए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 261,
+   "startFrame": 20387,
+   "endFrame": 20420,
+   "text": "आज सात साल हो गए।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 262,
+   "startFrame": 20442,
+   "endFrame": 20541,
+   "text": "पापा सुबह की सैर पर जाते हैं, और रोज़ मेरा फ़ोन देखकर पूछते हैं, चार साल पुराना क्यों?",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 263,
+   "startFrame": 20555,
+   "endFrame": 20584,
+   "text": "मैं कहता हूँ, चलता है।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 264,
+   "startFrame": 20599,
+   "endFrame": 20755,
+   "text": "पिछली दिवाली मैंने काका के स्कूटर का बायाँ शीशा लगवा दिया।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 265,
+   "startFrame": 20778,
+   "endFrame": 20817,
+   "text": "काका ने देखा, बोले,",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 266,
+   "startFrame": 20817,
+   "endFrame": 20884,
+   "text": "अब पीछे देखने की आदत पड़ जाएगी।",
+   "speaker": "tauji"
+  },
+  {
+   "i": 267,
+   "startFrame": 20907,
+   "endFrame": 20927,
+   "text": "मैंने कहा,",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 268,
+   "startFrame": 20927,
+   "endFrame": 20996,
+   "text": "आपके पीछे बैठकर तो सब आगे ही दिखता है।",
+   "speaker": "beta"
+  },
+  {
+   "i": 269,
+   "startFrame": 21031,
+   "endFrame": 21059,
+   "text": "और म्यूज़ियम?",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 270,
+   "startFrame": 21079,
+   "endFrame": 21132,
+   "text": "काका ने पूछा था ना, कौन-सा म्यूज़ियम?",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 271,
+   "startFrame": 21155,
+   "endFrame": 21184,
+   "text": "मैंने जवाब दे दिया है।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 272,
+   "startFrame": 21202,
+   "endFrame": 21212,
+   "text": "कहीं नहीं।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 273,
+   "startFrame": 21240,
+   "endFrame": 21320,
+   "text": "नीला स्कूटर आज भी उसी गली में खड़ा है।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 274,
+   "startFrame": 21346,
+   "endFrame": 21379,
+   "text": "तीन किक में स्टार्ट होता है।",
+   "speaker": "NARRATOR"
+  },
+  {
+   "i": 275,
+   "startFrame": 21398,
+   "endFrame": 21419,
+   "text": "कभी-कभी दो में।",
+   "speaker": "NARRATOR"
+  }
+ ]
+}

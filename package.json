@@ -1,0 +1,30 @@
+{
+  "name": "kaka-ka-scooter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prep": "node scripts/prep.mjs --srt public/subtitles.srt --voice public/voice.mp3 --out src/data --fps 30",
+    "fontcheck": "node scripts/check-font.mjs --font public/fonts/Aparajita.ttf --srt public/subtitles.srt && node scripts/check-font.mjs --font public/fonts/Teko-Regular.ttf --srt public/subtitles.srt",
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Main out/video.mp4 --codec=h264 --crf=18 --image-format=jpeg --jpeg-quality=92 --concurrency=50%",
+    "render:draft": "remotion render src/index.ts Main out/draft.mp4 --codec=h264 --crf=28 --scale=0.5 --image-format=jpeg --concurrency=75%",
+    "render:parts": "node scripts/render-parts.mjs",
+    "browser": "remotion browser ensure",
+    "typecheck": "tsc --noEmit",
+    "split": "node scripts/split.mjs out/video.mp4 out/parts",
+    "render:all": "node scripts/render-parts.mjs && node scripts/split.mjs out/video.mp4 out/parts"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.250",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.250"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "fontkit": "2.0.4",
+    "tsx": "^4.23.15",
+    "typescript": "5.5.4"
+  }
+}
